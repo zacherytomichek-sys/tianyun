@@ -16,6 +16,12 @@
   const itemName = new URLSearchParams(window.location.search).get("item");
   const content = document.querySelector("#detail-content");
   const notFound = document.querySelector("#detail-not-found");
+  const sectionSeoKeywords = {
+    airports: ["机场推荐", "机场分享", "机场评测", "梯子推荐", "VPN推荐"],
+    "ip-tools": ["IP工具箱", "IP查询", "DNS检测", "网络测速"],
+    "proxy-apps": ["代理软件", "代理客户端", "VPN软件", "官方下载"],
+    guides: ["网络使用指南", "代理软件教程", "VPN使用指南", "VPS教程"]
+  };
 
   const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
     "&": "&amp;",
@@ -24,6 +30,16 @@
     '"': "&quot;",
     "'": "&#39;"
   })[char]);
+
+  function updateSeo(title, description, keywords) {
+    document.title = title;
+    document.querySelector('meta[name="description"]').setAttribute("content", description);
+    document.querySelector('meta[name="keywords"]').setAttribute("content", keywords);
+    document.querySelector('meta[property="og:title"]').setAttribute("content", title);
+    document.querySelector('meta[property="og:description"]').setAttribute("content", description);
+    document.querySelector('meta[name="twitter:title"]').setAttribute("content", title);
+    document.querySelector('meta[name="twitter:description"]').setAttribute("content", description);
+  }
 
   const guidance = {
     airports: {
@@ -348,7 +364,11 @@
   }
 
   function showNotFound() {
-    document.title = "条目不存在 — 天沄极速";
+    updateSeo(
+      "条目不存在 — 天沄极速",
+      "未找到对应的天沄极速栏目条目。返回机场推荐、IP 工具箱、代理软件或使用指南继续浏览。",
+      "天沄极速,机场推荐,IP工具箱,代理软件,使用指南"
+    );
     notFound.hidden = false;
   }
 
@@ -373,7 +393,19 @@
   const platforms = item.platforms || [];
   const tags = [...new Set([...(item.tags || []), ...platforms])];
 
-  document.title = `${item.name} — ${sectionTitle} — 天沄极速`;
+  const seoTitle = `${item.name}｜${sectionTitle} — 天沄极速`;
+  const seoDescription = section === "airports"
+    ? `关于「${item.name}」的机场推荐参考：首轮测评摘要、测试条件、推荐理由和风险提示。${item.description}`
+    : `${item.name}：${item.description}查看天沄极速整理的${sectionTitle}资料、使用建议与核对清单。`;
+  const seoKeywords = [...new Set([
+    item.name,
+    item.category,
+    ...(item.tags || []),
+    ...(item.platforms || []),
+    ...sectionSeoKeywords[section],
+    "天沄极速"
+  ])].join(",");
+  updateSeo(seoTitle, seoDescription.slice(0, 160), seoKeywords);
   document.querySelectorAll(".nav-link[data-page]").forEach((link) => {
     const selected = link.dataset.page === section;
     link.classList.toggle("is-active", selected);

@@ -2,7 +2,7 @@ window.netFieldData = {
   airports: {
     title: "机场推荐",
     kicker: "01 / SERVICE DIRECTORY",
-    description: "先确定使用场景，再比较服务信息与复核状态。",
+    description: "机场推荐与机场分享参考：按预算、线路、节点表现和首轮测评记录比较候选，为梯子或 VPN 选择提供辅助信息。",
     source: "https://vpsknow.com/airport-recommendations",
     categories: ["免费试用", "预算/性价比", "备用按量", "家宽/住宅节点", "高端专线"],
     takeaways: [
@@ -568,7 +568,7 @@ window.netFieldData = {
   "ip-tools": {
     title: "IP 工具箱",
     kicker: "02 / NETWORK DIAGNOSTICS",
-    description: "按检测目的选择工具；不同数据库的结果可能存在差异。",
+    description: "按检测目的查找 IP 查询、网络诊断和隐私检测工具；不同数据库的结果可能存在差异。",
     source: "https://vpsknow.com/ip-check",
     categories: ["出口查询", "IP 数据库", "风险检测", "路由与 ASN", "隐私检测", "连通与测速", "公网暴露面"],
     takeaways: [
@@ -712,7 +712,7 @@ window.netFieldData = {
   "proxy-apps": {
     title: "代理软件",
     kicker: "03 / CLIENT DIRECTORY",
-    description: "按设备与订阅格式选择客户端，安装前确认项目维护状态。",
+    description: "浏览代理软件与 VPN 客户端目录，按设备和订阅格式选择；安装前确认项目维护状态与官方下载来源。",
     source: "https://vpsknow.com/proxy-tools",
     categories: ["Windows", "Android", "iOS", "macOS", "Linux", "HarmonyOS", "路由器", "电视"],
     takeaways: [

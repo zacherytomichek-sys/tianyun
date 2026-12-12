@@ -766,7 +766,51 @@ body { font-size: 15px; line-height: 1.65; }
 .airport-curation-link, .airport-curation-official { color: var(--green); font-size: 12px; }
 .airport-curation-speed .airport-curation-link, .airport-curation-speed .airport-curation-official { color: #e3a06f; }
 
+.seo-guide-section { padding-top: 40px; }
+.seo-guide-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
+.seo-guide-card { min-width: 0; padding: 19px; display: flex; flex-direction: column; align-items: flex-start; border: 1px solid #354239; border-top: 3px solid #78987c; border-radius: 3px; background: #111713; transition: background .2s ease, transform .2s ease; }
+.seo-guide-card:hover { background: #18211a; transform: translateY(-2px); }
+.seo-guide-number { color: #a4b2a5; font: 10px "DM Mono", monospace; letter-spacing: 1px; }
+.seo-guide-card h3 { margin: 14px 0 8px; color: #e2e9e3; font-size: 17px; line-height: 1.5; }
+.seo-guide-card p { margin: 0 0 20px; color: #a6b0a8; font-size: 13px; line-height: 1.75; }
+.seo-guide-read { margin-top: auto; color: var(--green); font-size: 12px; }
+.seo-article { max-width: 1100px; margin: 0 auto; padding: 42px 32px 76px; }
+.seo-article-breadcrumb { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; color: #9eaaa0; font-size: 13px; }
+.seo-article-breadcrumb a { color: var(--green); }
+.seo-article-header { max-width: 850px; margin: 38px 0 30px; padding: 0 0 26px 20px; border-left: 3px solid var(--green); border-bottom: 1px solid #435247; }
+.seo-article-header h1 { margin: 12px 0; color: #e6ede7; font: 500 clamp(30px, 4vw, 44px)/1.3 var(--serif); }
+.seo-article-header p { max-width: 760px; margin: 0; color: #b6c0b8; font-size: 16px; line-height: 1.9; }
+.seo-article-meta { color: #8d9990; font: 10px "DM Mono", monospace; letter-spacing: 1px; }
+.seo-article-body { max-width: 850px; }
+.seo-article-body section { margin: 26px 0; padding: 22px 24px; border: 1px solid #303b33; border-radius: 3px; background: #101512; }
+.seo-article-body h2 { margin: 0 0 12px; color: #dce5dd; font-size: 22px; line-height: 1.5; }
+.seo-article-body h3 { margin: 20px 0 8px; color: #d5dfd7; font-size: 16px; }
+.seo-article-body p, .seo-article-body li { color: #b8c2ba; font-size: 15px; line-height: 1.9; }
+.seo-article-body p { margin: 10px 0; }
+.seo-article-body ul, .seo-article-body ol { padding-left: 22px; }
+.seo-article-body li + li { margin-top: 8px; }
+.seo-article-callout { padding: 15px 17px; border-left: 3px solid #d59a68; background: #181711; color: #c9c1b2; font-size: 14px; line-height: 1.85; }
+.seo-article-body a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+.seo-article-faq details { padding: 13px 0; border-top: 1px solid #303b33; }
+.seo-article-faq summary { color: #dce5dd; font-size: 15px; font-weight: 600; cursor: pointer; }
+.seo-article-faq details p { margin-bottom: 0; }
+.seo-related-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.seo-related-links a { padding: 11px 14px; border: 1px solid #435247; border-radius: 3px; text-decoration: none; }
+
 @media (max-width: 700px) {
+  .seo-guide-section { padding-top: 28px; }
+  .seo-guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .seo-guide-card { padding: 14px 12px; }
+  .seo-guide-card h3 { margin-top: 11px; font-size: 15px; }
+  .seo-guide-card p { font-size: 12px; }
+  .seo-article { padding: 28px 20px 50px; }
+  .seo-article-header { margin-top: 26px; padding-left: 14px; }
+  .seo-article-header p { font-size: 14px; }
+  .seo-article-body section { padding: 17px 15px; }
+  .seo-article-body h2 { font-size: 19px; }
+  .seo-article-body p, .seo-article-body li { font-size: 14px; }
+  .seo-related-links { flex-direction: column; }
+
   .airport-curation { padding: 14px; }
   .airport-curation-grid { grid-template-columns: 1fr; gap: 10px; }
   .airport-curation-heading h2 { font-size: 22px; }
