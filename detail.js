@@ -31,14 +31,16 @@
     "'": "&#39;"
   })[char]);
 
-  function updateSeo(title, description, keywords) {
+  function updateSeo(title, description, keywords, canonicalUrl) {
     document.title = title;
     document.querySelector('meta[name="description"]').setAttribute("content", description);
     document.querySelector('meta[name="keywords"]').setAttribute("content", keywords);
     document.querySelector('meta[property="og:title"]').setAttribute("content", title);
     document.querySelector('meta[property="og:description"]').setAttribute("content", description);
+    document.querySelector('meta[property="og:url"]').setAttribute("content", canonicalUrl);
     document.querySelector('meta[name="twitter:title"]').setAttribute("content", title);
     document.querySelector('meta[name="twitter:description"]').setAttribute("content", description);
+    document.querySelector('link[rel="canonical"]').setAttribute("href", canonicalUrl);
   }
 
   const guidance = {
@@ -367,8 +369,10 @@
     updateSeo(
       "条目不存在 — 天沄极速",
       "未找到对应的天沄极速栏目条目。返回机场推荐、IP 工具箱、代理软件或使用指南继续浏览。",
-      "天沄极速,机场推荐,IP工具箱,代理软件,使用指南"
+      "天沄极速,机场推荐,IP工具箱,代理软件,使用指南",
+      "https://tianyuntuijian.com/"
     );
+    document.querySelector('meta[name="robots"]').setAttribute("content", "noindex,follow");
     notFound.hidden = false;
   }
 
@@ -405,7 +409,9 @@
     ...sectionSeoKeywords[section],
     "天沄极速"
   ])].join(",");
-  updateSeo(seoTitle, seoDescription.slice(0, 160), seoKeywords);
+  const canonicalUrl = new URL("https://tianyuntuijian.com/detail.html");
+  canonicalUrl.search = new URLSearchParams({ section, item: item.name }).toString();
+  updateSeo(seoTitle, seoDescription.slice(0, 160), seoKeywords, canonicalUrl.href);
   document.querySelectorAll(".nav-link[data-page]").forEach((link) => {
     const selected = link.dataset.page === section;
     link.classList.toggle("is-active", selected);
