@@ -119,7 +119,7 @@ window.netFieldData = {
         status: "先体验再选择",
         statusType: "neutral",
         updated: "来源页核对",
-        website: "https://go.uukk.de/jinyun",
+        website: "https://216.236.63.115/#/register?code=ShMOorhd",
         href: "https://vpsknow.com/airport-recommendations"
       },
       {
