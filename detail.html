@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090b0a">
+    <meta name="description" content="天沄极速栏目条目的站内详情、使用建议与核对清单。">
+    <title>条目详情 — 天沄极速</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./data.js" defer></script>
+    <script src="./app.js" defer></script>
+    <script src="./detail.js" defer></script>
+  </head>
+  <body data-page="detail">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="天沄极速首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>天沄极速</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a class="nav-link" href="./index.html" data-page="home">首页</a>
+        <a class="nav-link" href="./airports.html" data-page="airports">机场推荐</a>
+        <a class="nav-link" href="./ip-tools.html" data-page="ip-tools">IP 工具箱</a>
+        <a class="nav-link" href="./proxy-apps.html" data-page="proxy-apps">代理软件</a>
+        <a class="nav-link" href="./guides.html" data-page="guides">使用指南</a>
+      </nav>
+      <span class="header-note">网络指南 / 2026</span>
+      <button class="menu-toggle" type="button" aria-label="打开导航" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main class="detail-section" id="detail-content" hidden>
+      <div class="page-back" id="detail-breadcrumb"></div>
+      <header class="detail-hero">
+        <div class="eyebrow dark-eyebrow"><span class="eyebrow-line"></span><span id="detail-kicker"></span></div>
+        <div class="detail-heading">
+          <h1 id="detail-title"></h1>
+          <span class="entry-status" id="detail-status"></span>
+        </div>
+        <p class="detail-summary" id="detail-summary"></p>
+        <div class="detail-tags" id="detail-tags"></div>
+      </header>
+
+      <section class="airport-test-card" id="airport-test-card" aria-labelledby="airport-test-title" hidden>
+        <div class="airport-test-heading">
+          <div>
+            <div class="eyebrow dark-eyebrow"><span class="eyebrow-line"></span><span id="airport-test-kicker">FIRST ROUND / TEXT ONLY</span></div>
+            <h2 id="airport-test-title">首轮实测结果</h2>
+          </div>
+          <span class="airport-test-date" id="airport-test-date"></span>
+        </div>
+        <p class="airport-test-environment"><strong>测试环境</strong><span id="airport-test-environment"></span></p>
+        <p class="airport-test-summary" id="airport-test-summary"></p>
+        <dl class="airport-test-results" id="airport-test-results"></dl>
+        <section class="airport-test-recommendation" aria-labelledby="airport-test-recommendation-title">
+          <div class="airport-test-recommendation-heading">
+            <h3 id="airport-test-recommendation-title">首测后的推荐理由</h3>
+            <strong id="airport-test-recommendation-verdict"></strong>
+          </div>
+          <ul id="airport-test-recommendation-reasons"></ul>
+        </section>
+        <p class="airport-test-caveat" id="airport-test-caveat"></p>
+        <p class="airport-test-source" id="airport-test-source"></p>
+      </section>
+
+      <div class="detail-grid">
+        <section class="detail-panel">
+          <div class="eyebrow dark-eyebrow"><span class="eyebrow-line"></span> FIELD NOTES</div>
+          <h2 id="detail-advice-title"></h2>
+          <p class="detail-advice-intro" id="detail-advice-intro"></p>
+          <ol class="detail-steps" id="detail-steps"></ol>
+        </section>
+        <aside class="detail-aside">
+          <section class="detail-panel detail-facts">
+            <div class="eyebrow dark-eyebrow"><span class="eyebrow-line"></span> AT A GLANCE</div>
+            <h2>条目信息</h2>
+            <dl>
+              <div><dt>所属分类</dt><dd id="detail-category"></dd></div>
+              <div><dt>适用平台</dt><dd id="detail-platforms"></dd></div>
+              <div><dt>条目提示</dt><dd id="detail-updated"></dd></div>
+            </dl>
+          </section>
+          <section class="detail-resource-card" id="detail-resource-panel" hidden>
+            <div class="eyebrow dark-eyebrow"><span class="eyebrow-line"></span><span id="detail-resource-kicker">RESOURCE</span></div>
+            <h2 id="detail-resource-title">打开资源</h2>
+            <p id="detail-resource-description"></p>
+            <a class="detail-resource-link" id="detail-resource-link" href="#" target="_blank" rel="noopener noreferrer">
+              <span id="detail-resource-link-label"></span> <span aria-hidden="true">↗</span>
+            </a>
+          </section>
+          <section class="detail-note">
+            <span class="detail-note-mark" aria-hidden="true">✳</span>
+            <div>
+              <strong>使用前先核对</strong>
+              <p id="detail-note-text"></p>
+            </div>
+          </section>
+        </aside>
+      </div>
+
+      <nav class="detail-pagination" id="detail-pagination" aria-label="同栏目条目导航"></nav>
+    </main>
+
+    <main class="detail-section detail-not-found" id="detail-not-found" hidden>
+      <div class="page-back"><a href="./index.html">← 返回首页</a><span> / NOT FOUND</span></div>
+      <div class="detail-panel">
+        <div class="eyebrow dark-eyebrow">ENTRY NOT FOUND</div>
+        <h1>没有找到这个条目</h1>
+        <p>链接可能已过期，或条目名称已更新。请返回栏目重新选择。</p>
+        <a class="detail-back-button" href="./index.html">返回首页 <span aria-hidden="true">↗</span></a>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>天沄极速</span>
+      </a>
+      <span class="footer-note">独立整理的网络工具与服务导航</span>
+      <div class="footer-right"><a href="./index.html">返回首页</a><span>© 2026 天沄极速</span></div>
+    </footer>
+  </body>
+</html>

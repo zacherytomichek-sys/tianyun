@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090b0a">
+    <meta
+      name="description"
+      content="网络工具与服务导航：机场推荐、IP 检测工具、代理客户端和实用指南。"
+    >
+    <title>天沄极速 — 网络工具与服务指南</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./data.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="天沄极速首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>天沄极速</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a class="nav-link is-active" href="./index.html" data-page="home" aria-current="page">首页</a>
+        <a class="nav-link" href="./airports.html" data-page="airports">机场推荐</a>
+        <a class="nav-link" href="./ip-tools.html" data-page="ip-tools">IP 工具箱</a>
+        <a class="nav-link" href="./proxy-apps.html" data-page="proxy-apps">代理软件</a>
+        <a class="nav-link" href="./guides.html" data-page="guides">使用指南</a>
+      </nav>
+      <span class="header-note">网络指南 / 2026</span>
+      <button class="menu-toggle" type="button" aria-label="打开导航" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> NETWORK FIELD GUIDE <span class="eyebrow-year">/ 2026</span></div>
+          <h1>把复杂的网络选择，<br><span>变得简单一点。</span></h1>
+          <p class="hero-intro">
+            从服务测评到实用工具，按你的需求找到下一步。清晰分类、信息来源与复核时间，帮你更有依据地做选择。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="./airports.html">开始探索 <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#directory">查看全部栏目 <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-footnote"><span class="mini-check">✓</span> 信息仅作参考 · 购买或安装前请核对官方来源</div>
+        </div>
+        <div class="hero-visual" aria-label="网络指南示意图">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="orbit-core"><span class="core-cross">✳</span><span>NET<br>FIELD</span></div>
+          <div class="orbit-point point-top"><span class="point-icon">↗</span><span>线路 · 测评</span></div>
+          <div class="orbit-point point-right"><span class="point-icon">⌁</span><span>IP · 网络</span></div>
+          <div class="orbit-point point-bottom"><span class="point-icon">◈</span><span>工具 · 指南</span></div>
+          <span class="visual-coord coord-a">31°13' N</span>
+          <span class="visual-coord coord-b">121°28' E</span>
+          <span class="visual-ring"></span>
+        </div>
+        <div class="hero-index"><span>01</span><span class="index-line"></span><span>FIELD NOTES</span></div>
+      </section>
+
+      <section class="directory-section" id="directory">
+        <div class="section-topline">
+          <div>
+            <div class="eyebrow dark-eyebrow"><span class="eyebrow-line"></span> EXPLORE THE DIRECTORY</div>
+            <h2>从这里，找到你的方向。</h2>
+          </div>
+          <p class="section-aside">四个入口覆盖从挑选服务、检查网络<br>到安装客户端与入门学习。</p>
+        </div>
+
+        <div class="category-grid" aria-label="内容分类">
+          <a class="category-card category-airports" href="./airports.html">
+            <span class="category-number">01 / SERVICE</span>
+            <span class="category-icon icon-plane" aria-hidden="true">↗</span>
+            <span class="category-title">机场推荐</span>
+            <span class="category-description">按预算、线路和使用场景筛选服务。</span>
+            <span class="category-bottom"><span class="item-count" data-count="airports">—</span><span class="arrow-round">↗</span></span>
+          </a>
+          <a class="category-card category-ip" href="./ip-tools.html">
+            <span class="category-number">02 / DIAGNOSTICS</span>
+            <span class="category-icon icon-ip" aria-hidden="true">IP</span>
+            <span class="category-title">IP 工具箱</span>
+            <span class="category-description">查出口、看归属，定位常见网络问题。</span>
+            <span class="category-bottom"><span class="item-count" data-count="ip-tools">—</span><span class="arrow-round">↗</span></span>
+          </a>
+          <a class="category-card category-apps" href="./proxy-apps.html">
+            <span class="category-number">03 / SOFTWARE</span>
+            <span class="category-icon icon-apps" aria-hidden="true">▣</span>
+            <span class="category-title">代理软件</span>
+            <span class="category-description">按设备平台了解客户端与官方项目。</span>
+            <span class="category-bottom"><span class="item-count" data-count="proxy-apps">—</span><span class="arrow-round">↗</span></span>
+          </a>
+          <a class="category-card category-guides" href="./guides.html">
+            <span class="category-number">04 / LEARNING</span>
+            <span class="category-icon icon-guides" aria-hidden="true">✳</span>
+            <span class="category-title">使用指南</span>
+            <span class="category-description">从基础概念到排障，按步骤开始。</span>
+            <span class="category-bottom"><span class="item-count" data-count="guides">—</span><span class="arrow-round">↗</span></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="method-section">
+        <div class="method-mark" aria-hidden="true">✳</div>
+        <div class="method-copy">
+          <div class="eyebrow">A NOTE ON SOURCES</div>
+          <h2>先看依据，再做决定。</h2>
+          <p>网络服务、IP 数据与软件版本都会变化。这里的内容仅作整理参考；购买或安装前，请自行核对服务提供方的最新说明。</p>
+        </div>
+        <div class="method-stamp"><span>CHECK</span><span>THE</span><span>SOURCE</span></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>天沄极速</span>
+      </a>
+      <span class="footer-note">独立整理的网络工具与服务导航</span>
+      <div class="footer-right">
+        <span>© 2026 天沄极速</span>
+      </div>
+    </footer>
+  </body>
+</html>
