@@ -86,9 +86,9 @@ window.netFieldData = {
             ]
           }
         },
-        status: "建议短期验证",
+        status: "链接失效，建议联系供应商",
         statusType: "caution",
-        updated: "来源页核对",
+        updated: "链接验证失败",
         website: "https://go.uukk.de/qingyu",
         href: "https://vpsknow.com/airport-recommendations"
       },
@@ -150,8 +150,8 @@ window.netFieldData = {
         },
         status: "核对近期测评",
         statusType: "neutral",
-        updated: "来源页核对",
-        website: "https://go.uukk.de/nicecc",
+        updated: "更新访问链接",
+        website: "https://yao.nicecc.cc/#/register?code=6uwdxCk7",
         href: "https://vpsknow.com/reviews/airports/nicecc-airport-review/"
       },
       {
