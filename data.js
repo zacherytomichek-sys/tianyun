@@ -118,8 +118,8 @@ window.netFieldData = {
         },
         status: "先体验再选择",
         statusType: "neutral",
-        updated: "来源页核对",
-        website: "https://216.236.63.115/#/register?code=ShMOorhd",
+        updated: "更新访问链接",
+        website: "https://216.236.63.115/#/register?code=ragaXtAd",
         href: "https://vpsknow.com/airport-recommendations"
       },
       {
