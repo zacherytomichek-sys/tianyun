@@ -214,8 +214,8 @@ window.netFieldData = {
         },
         status: "适合短期备用",
         statusType: "caution",
-        updated: "参考站有测评",
-        website: "https://go.uukk.de/vpnmiao",
+        updated: "更新访问链接",
+        website: "https://app.miaonetwork.com/#/register?code=KM1IJ0bB",
         href: "https://vpsknow.com/reviews/airports/miaomiao-vpn-review/"
       },
       {
